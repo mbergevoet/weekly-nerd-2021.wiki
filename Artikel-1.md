@@ -7,3 +7,8 @@
 ## How to use Webpack
 
 ## Situations to use Webpack
+
+## Pro's & Con's
+
+## Sources:
+https://webpack.js.org/

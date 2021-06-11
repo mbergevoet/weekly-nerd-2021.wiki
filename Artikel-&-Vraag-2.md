@@ -1,14 +1,9 @@
-# CSS Container Queries
+# Vraag 2
 
-## Why container queries
-
-## Importance
-
-## How do container queries work
-
-## Container queries use cases
+# Antwoord
 
 
+***
 
-## Sources
-https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Container_Queries
+
+# Het artikel

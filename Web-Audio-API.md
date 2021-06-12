@@ -4,6 +4,8 @@ For the meesterproef I had to learn how to work with the Web Audio API and some 
 
 ## What is the Web Audio API
 
+the Web Audio API allows you to have the browser play sounds.
+
 You can find all the interfaces [here](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API#web_audio_api_interfaces
 ) 
 ## What does it do

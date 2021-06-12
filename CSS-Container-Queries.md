@@ -14,3 +14,4 @@ As the word queries suggests, it is basicly the same as media queries but instea
 
 ## Sources
 https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Container_Queries
+https://www.smashingmagazine.com/2021/05/complete-guide-css-container-queries/

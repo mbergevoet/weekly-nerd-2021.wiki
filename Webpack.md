@@ -6,27 +6,67 @@ I've heard the term Webpack a few times now and I still don't really know what i
 
 First off, what is it?
 
-Webpack is a buildprocess for JavaScript applications that bundles and converts code into something the browser can understand. If you're working with JavaScript modules or Next.js or SASS the browser doesn't directly understand what is being written. But if you use Webpack it can all be converted and bundled in to JavaScript (with the use of Babel) and CSS the browser can understand. In a way it's similair to Gulp, which also bundles and optimizes your code when working with the programming languages I just described.
+Webpack is a buildprocess for JavaScript applications that bundles and converts code into something the browser can understand. If you're working with JavaScript modules, Next.js or SASS the browser doesn't directly understand what is being written. But if you use Webpack it can all be converted and bundled into JavaScript (with the use of Babel) and CSS the browser can understand. In a way it's similair to Gulp, which also bundles and optimizes your code when working with the programming languages I just described.
 
 ## How to use Webpack
 
-To use Webpack you need to install it first. Just like other build processes it can be installed via npm. And to be able to use it in the command line you also have to install the CLI.
+
+### Installation
+
+To use Webpack you need to install it first. Just like other build processes it can be installed via npm. And to be able to use it in the command line you also have to install the Command Line Interface (CLI).
 
 ```
 $ npm install --save-dev webpack
 $ npm install --save-dev webpack-cli
 ```
 
-Now the file structure has to be made in such a way that the course code can be proccesed in to distribution code. This is done by creating a `src` folder and a `dist` folder. The distrubution code will be interpreted by the browser as it's name suggests.
+### Config
 
 To avoid having to type a long list of commands into the CLI you can use a webpack config file (`webpack.config.js`) to the most of the work for you. But according to the Webpack website it isn't strictly required to have one as of version 4. 
 
 A config file can be automaticly generated with
 ```
 $ npx webpack --config webpack.config.js
+
+or
+
+$ npx webpack-cli init
 ```
 
-Config files can get really complicated so I won't eleborate more on them.
+Config files can get really complicated and can change depending on the case you use it in. There are different config file type you use in certain scenario's which can often be found on the internet for you to download. 
+
+### Entry
+
+The entry in a config file is the file Webpack should start from to bundle your code. Webpack will make an internal dependency graph which servers as a blueprint for all the dependencies and libraries that your app depends on.
+
+### File tree and output
+
+Webpack will create a `./dist` folder for the the source code to be be proccesed in to. This has to be specified in the config file as well. 
+
+```js
+module.exports = {
+  entry: './path/to/my/entry/file.js',
+};
+```
+
+### Loaders
+
+Webpack uses so called "Loaders" to change your code into a bundled version. Loaders do the actually convering of your source code into the distribution code with the applied filters. It takes the source code as parameter and spits out the changed version in to you `dist` folder.
+
+```js
+module.exports = {
+  output: {
+    filename: 'my-first-webpack.bundle.js',
+  },
+  module: {
+    rules: [{ test: /\.txt$/, use: 'raw-loader' }],
+  },
+};
+```
+
+`test` refers to which file or files should be transformed. An `use` refers to the name of the loader you want to use, or in aother words in what way you want to transform the source code.
+
+### Build script
 
 Just like with Gulp or other build processes you can make a build script in your package.json.
 ```js
@@ -35,9 +75,15 @@ Just like with Gulp or other build processes you can make a build script in your
 }
 ```
 
-## Situations to use Webpack
+## Why use webpack
+
+As I mentioned there are other solutions out there to bundle your code. Well because the development invirement is greatly expanding there are always new langueages and new ways of development in the works. To make it easy why not make use of the different options out there and have them.
 
 ## Pro's & Con's
+
+Webpack is widely used and accepted. There is a lot of documentation about it and when scouring the internet for fixes to you problems there will most likely be selutions on a lot of forums that will help you fix the issue. 
+
+As there are new versions of webpack in development it might be difficult to keep up with the latest changes and syntaxes in your config files.
 
 ## Sources:
 https://webpack.js.org/

@@ -4,16 +4,15 @@ In de post Wat is een goede frontend developer op CSS tricks staat een lijst int
 
 # Antwoord
 
-Ik denk dat er ten eerste dat er twee kanten zijn van front-ender zijn. Je moet goed kunnen omgaan met het maken van iets dat naar wens is en ten tweede moet je moet de technische vaardigheden hebben om dat gene te maken. 
+Ik denk dat er ten eerste dat er twee kanten zijn van front-ender zijn. Je moet goed zijn in de omgang en communicatie met de klant met het maken van iets dat naar wens is en ten tweede moet je moet de technische vaardigheden hebben om dat product te maken.
 
-Je moet goed kunnen communiceren met je opdrachtegever. Het is belangrijk dat je maakt wat die wil. Je moet daarbij kunnen iterreren, dingen benaderen van verschillende invalshoeken en nieuwe dingen proberen. Je moet goed kunnen plannen en vooruit denken hoe je dingen gaat aanpakken want voorbereiding kan veel tijd schelen. Ook moet je je kunnen inleven in gebruikers en testen met de doelgroep waarvoor je een product maakt.
+Je moet goed kunnen communiceren met je opdrachtgever. Het is belangrijk dat je maakt wat die wil. Je moet daarbij kunnen iterreren, dingen benaderen van verschillende invalshoeken en nieuwe dingen proberen. Je moet goed kunnen plannen en vooruit denken hoe je dingen gaat aanpakken want voorbereiding kan veel tijd schelen. Ook moet je je kunnen inleven in gebruikers en testen met de doelgroep waarvoor je een product maakt.
 
 Dan is het het deel waar je daadwerkelijk gaat maken. Je moet kennis hebben van HTML, CSS en JavaScript als basis. Je moet weten wat de mogelijkheden zijn van deze "talen". Daar binnen zitten natuurlijk weer verdiepingen zoals templating, frameworks, node, client en serverside JavaScript. Verder moet je kunnen omgaan met Github, code edittors en stackoverflow omdat dit de middelen zijn die je code tot leven brengen en die je helpen als je vast zit.
+Omdat het front-end landschap elk jaar (of elke maand zelfs wel) razend snel vernieuwd en verbetert moet je ook leergierig zijn om bij de tijd te blijven. Je moet je blijven ontwikkelen om de vetste dingen te maken.
 
-Omdat het front-end landschap elk jaar (of elke maand zelfs wel) razend snel vernieuwd en verbetert moet je ook leergierig zijn om bij de tijd te blijven. Je moet je blijven ontwikkelen om de vetste dingen te maken. 
+Zelf vind ik bezig zijn met de visuele en ontwerp kant erg leuk. Om dingen echt te maken die je hebt bedacht. het stylen van een webpagina vind ik één van de leukste dingen die er is omdat het zo vrij en gaaf is om je creatie tot leven te zien komen. Ik zie mezelf ook meer als een visuele front-ender die in discussie gaat met de ux-designer en vormgever om ontwerpen zo goed mogelijk tot zijn recht te laten komen. Tot op een zekere hoogte hou ik wel van puzzelen en en fixen van bugs (tenzij je echt uren lang zit aan het fixen van één klein probleempje), dat is ook één van de redenen dat ik bij de technische kant van CMD ben beland. Meer technisch, met Javascript en serverside code ben ik wat minder sterk al denk ik zeker dat ik tijdens dit derde jaar en de minor enorm gegroeid bent op dat vlak. Ik ben het ook steeds leuker gaan vinden. Maar er is nog steeds veel dat ik moet leren.
 
-Zelf vind ik bezig zijn met de visuele en ontwerp kant erg leuk. Om dingen echt te maken die je hebt bedacht. het stylen van een webpagina vind ik één van de leukste dingen die er is omdat het zo vrij en gaaf is om je creatie tot leven te zien komen. Ik zie mezelf ook meer als een visuele front-ender die in discussie gaat met de ux-designer en vormgever om ontwerpen zo goed mogelijk tot zijn recht te laten komen.
-Tot op een zekere hoogte hou ik wel van puzzelen en en fixen van bugs (tenzij je echt uren lang zit aan het fixen van één klein probleempje), dat is ook één van de redenen dat ik bij de technische kant van CMD ben beland. Meer technisch, met Javascript en serverside code ben ik wat minder sterk al denk ik zeker dat ik tijdens dit derde jaar en de minor enorm gegroeid bent op dat vlak. Ik ben het ook steeds leuker gaan vinden. Maar er is nog steeds veel dat ik moet leren. 
 
 # Aantekeningen Weekly Nerd 1
 

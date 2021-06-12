@@ -4,7 +4,8 @@ I've heard the term Webpack a few times now and I still don't really know what i
 
 ## What is Webpack?
 
-First off, what is it? Webpack is a buildprocess for JavaScript applications that bundles and converts code into something the browser can understand. If you're working with JavaScript modules or Next.js or SASS the browser doesn't directly understand what is being written. But if you use Webpack it can all be converted and bundled in to JavaScript (with the use of Babel) and CSS the browser can understand. In a way it's similair to Gulp, which also bundles and optimizes your code when working with the programming languages I just described.
+First off, what is it? <br> 
+Webpack is a buildprocess for JavaScript applications that bundles and converts code into something the browser can understand. If you're working with JavaScript modules or Next.js or SASS the browser doesn't directly understand what is being written. But if you use Webpack it can all be converted and bundled in to JavaScript (with the use of Babel) and CSS the browser can understand. In a way it's similair to Gulp, which also bundles and optimizes your code when working with the programming languages I just described.
 
 ## How to use Webpack
 

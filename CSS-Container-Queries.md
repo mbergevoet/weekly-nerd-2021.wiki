@@ -1,6 +1,10 @@
 # CSS Container Queries
 
-## Why container queries
+I think I know what container queries are but I;ve never had to use them before. I wish it had been in the CSS To The Rescue course as I'm only scratching the surface in this article. 
+
+## What are container queries
+
+As the word queries suggests, it is basicly the same as media queries but instead working for the whole viewport it works only for a container. The syntax for container queries is also quite similar to media queries. 
 
 ## Importance
 

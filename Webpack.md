@@ -8,6 +8,31 @@ First off, what is it? Webpack is a buildprocess for JavaScript applications tha
 
 ## How to use Webpack
 
+To use Webpack you need to install it first. Just like other build processes it can be installed via npm. And to be able to use it in the command line you also have to install the CLI.
+
+```
+$ npm install --save-dev webpack
+$ npm install --save-dev webpack-cli
+```
+
+Now the file structure has to be made in such a way that the course code can be proccesed in to distribution code. This is done by creating a `src` folder and a `dist` folder. The distrubution code will be interpreted by the browser as it's name suggests.
+
+To avoid having to type a long list of commands into the CLI you can use a webpack config file (`webpack.config.js`) to the most of the work for you. But according to the Webpack website it isn't strictly required to have one as of version 4. 
+
+A config file can be automaticly generated with
+```
+$ npx webpack --config webpack.config.js
+```
+
+Config files can get really complicated so I won't eleborate more on them.
+
+Just like with Gulp or other build processes you can make a build script in your package.json.
+```js
+"scripts": {
+   "build": "webpack"
+}
+```
+
 ## Situations to use Webpack
 
 ## Pro's & Con's

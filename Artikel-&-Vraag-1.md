@@ -143,11 +143,17 @@ Permissie systeem onderwater ingebouwt waardoor niet iedereen toegang heeft tot 
 ### Cijfers
 
 2 frontenders
+
 2 backenders
+
 2 designers
+
 14 scrum sprints
+
 350 tickets
+
 68014 regels code
+
 2400+ commits
 
 ***

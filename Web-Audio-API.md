@@ -1,4 +1,4 @@
-# Web Audio API
+# Introduction to the Web Audio API
 
 For the meesterproef I had to learn how to work with the Web Audio API and some libraries
 

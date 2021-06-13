@@ -117,7 +117,55 @@ I used this sampler instead of Tone.js' one because the looping was a lot easier
 
 Tone.js is interesting because it is a really versatile librabry. It's basicly music producing software without an interface and instead has code. A lot of the terminology also is derived from music producing software. Terms like oscillator, attack, release, sine shaped tones, sawtooth shaped tones, square shaped tones.
 
-The API documentation is quite extensive which is nice but it also doesn't make a whole lot of sense. So a lot of the code I will show now may not be the best as I had to figure it all out by myself with a lot of trial and error. In my project I mostly use it to make synths with and apply weird and cool effects to the melodies. But once you understand it better you can do a lot of great things with it.
+The API documentation is quite extensive which is nice but it also doesn't make a whole lot of sense. So a lot of the code I will show now may not be the best as I had to figure it all out by myself with a lot of trial and error. In my project I mostly use it to make synths with and apply weird and cool effects to the melodies. Tone.js has all kinds of synths and effects with unique sounds to them. <br>
+But the main reason I chose Tone.js is because you don't need samples to make music. 
+
+I will explain the code I used in my project.
+
+```js
+const melody = ["C3", ["E3", "G3"], "D3", ["C3", "A3"], "B2", "C2", ["E3", "A2"], "G2", "C4"];
+
+let synth = new Tone.Synth({
+        oscillator: {
+            type: "fatsawtooth",
+            volume: 0.2
+        },
+        envelope: {
+            attack: 0.05,
+            decay: 0.5,
+            sustain: 0.5,
+            release: 1
+        }
+    }).toDestination();
+
+    sequenceOne = new Tone.Sequence(function(time, note) {
+        synth.triggerAttackRelease(note, 0.5)
+        console.log(note)
+    }, melody, '4n')
+
+    Tone.Transport.bpm.value = 150
+    Tone.Transport.start()
+    sequenceOne.start()
+```
+
+To begin making music I add a synth to play the notes. Inside it I set up the synth which determins how the synth will sound. In the `oscilator` part you can set a shape for you tone, this wil greatly affect how it's going to sound. In the envelope you can have minor changes to the sound. After the setup I send it to the destination as is the same with the vanilla Web Audio API.
+
+Something that's really cool about Tone.js is you can have an array of notes be loaded in by a sequence. A sequence is basicly a loop and will play the melody continuously. The melody is the first line of code. The sequence will also be responsible for the attack and release of the notewhich means how long the fade in and fade out of a note will be. I also specify what araay to use for the melody and after that I set the time scale with `4n`.
+
+Then I start the audio by `Tone.Transport.start()` and I also have to start the sequence with `sequenceOne.start()`. To stop the audio I have it hooked up to a button which will call `Tone.Transport.stop()` to stop the melody from playing. 
+
+Then I also add an effect to the synth as follows:
+
+```js
+const autoPanner = new Tone.AutoPanner("4n").toDestination().start();
+const oscillator = new Tone.Oscillator().connect(autoPanner).start();
+```
+
+This method seems to have similarities to the way the vanilla Web Audio API applies effects to the music. You also need an oscilator to add an effect and the `.connect()` part seems the same aswell. All effects in Tone.js are also able to be customized further if necessary
+
+## Wrapping up
+
+I enjoyed learning about sound in the browser. There were a few hickups as the documentation can be quite daunting in the beginning. It also doesn't help I don't know a enough about music production so the cycle of working wasn't always the most logical.
 
 ## Sources
 

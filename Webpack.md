@@ -97,7 +97,22 @@ import Styles from '-!style-loader!css-loader?modules!./styles.css';
 
 ### Webpack plugins
 
+According to the webpack website "Plugins are the backbone of webpack. webpack itself is built on the same plugin system that you use in your webpack configuration!". And there are a lot of plugins for Webpack that's I won't go in to detail about what they do. I'm guessing you use different plugins for specific situations. For a plugin to work you have to make a new instance of it by using `new`.
 
+You can use plugins in your config file just like this.
+
+```js
+plugins: [
+    new webpack.ProgressPlugin(),
+    new HtmlWebpackPlugin({ template: './src/index.html' }),
+  ]
+```
+
+Or you can use it in your script by writing to following. Of course the name of the plugin will vary.
+
+```js
+new webpack.ProgressPlugin().apply(compiler);
+```
 
 ### Build script
 

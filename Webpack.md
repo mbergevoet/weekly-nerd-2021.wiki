@@ -123,7 +123,7 @@ Just like with Gulp or other build processes you can make a build script in your
 }
 ```
 
-## Wrapping up why use webpack
+## Wrapping up & why use webpack
 
 As I mentioned there are other solutions out there to bundle your code. Well because the development environment is greatly expanding there are always new langueages and new ways of development in the works. To make it easy why not make use of the different options out there and have them work together by bundeling them with Webpack. 
 

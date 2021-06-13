@@ -28,7 +28,7 @@ Ik ben er achter gekomen hoe veel mensen niet kunnen profiteren van alle mogelij
 
 ***
 
-# Aantekeningen week 3
+# Aantekeningen Weekly Nerd 3
 
 Dave bitter
 oud CDM student en developer, werkt met frameworks

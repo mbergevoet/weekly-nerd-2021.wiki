@@ -16,4 +16,4 @@ In de recruitment van bedrijven zal ook veel moeten veranderen. Want die bepaald
 
 # Het artikel
 
-[Link naar artikel]()
+[Link naar artikel](https://github.com/mbergevoet/weekly-nerd-2021/wiki/CSS-Container-Queries)

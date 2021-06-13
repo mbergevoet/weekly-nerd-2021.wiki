@@ -123,17 +123,15 @@ Just like with Gulp or other build processes you can make a build script in your
 }
 ```
 
-## Why use webpack
+## Wrapping up why use webpack
 
 As I mentioned there are other solutions out there to bundle your code. Well because the development environment is greatly expanding there are always new langueages and new ways of development in the works. To make it easy why not make use of the different options out there and have them work together by bundeling them with Webpack. 
 
 Webpack also supports modules. Which on themselves greatly simplify complex code and allow for better scalebility of large applications. So why not use Webpack with modules because is also supports a lot of module formats.
 
-## Pro's & Con's
-
 Webpack is widely used and accepted. There is a lot of documentation about it and when scouring the internet for fixes to you problems there will most likely be selutions on a lot of forums that will help you fix the issue. 
 
-As there are new versions of webpack in development it might be difficult to keep up with the latest changes and syntaxes in your config files.
+I'm not sure yet when I will be using it. Probably on larger scale projects where code can get messy with a lot of different languages. But at least now I know what it is, what it does and the basics on how to use it. But Obiously I still have to actually try it.
 
 ## Sources:
 https://webpack.js.org/

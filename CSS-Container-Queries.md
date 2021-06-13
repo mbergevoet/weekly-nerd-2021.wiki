@@ -4,7 +4,7 @@ I think I know what container queries are but I've never had to use them before.
 
 ## What are container queries
 
-Container queries allow containers to be seperate from each other nad have unique styling depending on the screen size of a user. As the word queries suggests, it is basicly the same as media queries but instead working for the whole viewport it works only for a container. The syntax for container queries is also quite similar to media queries. You can see the syntax below.
+Container queries allow containers to be seperate from each other and have unique styling depending on the screen size of a user. As the word queries suggests, it is basicly the same as media queries but instead working for the whole viewport it works only for a container. The syntax for container queries is also quite similar to media queries. You can see the syntax below.
 
 ```css
 @container (min-width: 312px) {
@@ -18,6 +18,10 @@ Container queries allow containers to be seperate from each other nad have uniqu
 As you can see in the image below you can change the layout of just the container of the content with container queries.
 
 ![Stuff](https://i.imgur.com/coPfGuy.png)
+
+The good thing about container queries is that you don't have to change everything about the container of the screen gets smaller or bigger. 
+
+Container queries take multiple types of values such as em, px or ch
 
 ## Importance
 

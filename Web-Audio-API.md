@@ -165,7 +165,7 @@ This method seems to have similarities to the way the vanilla Web Audio API appl
 
 ## Wrapping up
 
-I enjoyed learning about sound in the browser. There were a few hickups as the documentation can be quite daunting in the beginning. It also doesn't help I don't know a enough about music production so the cycle of working wasn't always the most logical.
+I enjoyed learning about sound in the browser. There were a few hickups as the documentation can be quite daunting in the beginning. It also doesn't help I don't know a enough about music production so the cycle of working wasn't always the most logical. But it's really cool to see what the browser can do with sound. And if used to it's full potential it can be a powerfull tool to make music with. When researching for the meesterproef and for this article I can across an article [How to create music with Tone.js](https://www.devbridge.com/articles/tonejs-coding-music-production-guide/) where Ričardas Faturovas explains how to code a quite complex song. It is truely a work of art, [here](https://www.devbridge.com/articles/tonejs-coding-music-production-guide/?wvideo=6xpr8q6nqk) is the end result.
 
 ## Sources
 

@@ -51,20 +51,53 @@ module.exports = {
 
 ### Loaders
 
-Webpack uses so called "Loaders" to change your code into a bundled version. Loaders do the actually convering of your source code into the distribution code with the applied filters. It takes the source code as parameter and spits out the changed version in to you `dist` folder.
+Webpack uses so called "Loaders" to change your code into differnet languages or bundled versions of your code. Loaders do the actually convering of your source code into the distribution code with the applied filters. It takes the source code as parameter and spits out the changed version in to you `dist` directory.
 
 ```js
 module.exports = {
   output: {
     filename: 'my-first-webpack.bundle.js',
   },
-  module: {
-    rules: [{ test: /\.txt$/, use: 'raw-loader' }],
-  },
+  rules: [
+      {
+        test: /\.css$/,
+        use: [
+          { loader: 'style-loader' },
+          {
+            loader: 'css-loader',
+            options: {
+              modules: true
+            }
+          },
+          { loader: 'sass-loader' }
+        ]
+      }
+    ]
 };
 ```
 
 `test` refers to which file or files should be transformed. An `use` refers to the name of the loader you want to use, or in aother words in what way you want to transform the source code.
+
+It's also possible to use loaders **inline** inside your code. This is done by using an import. This allows you to overrule any loaders configured in the config file.
+
+```js
+// Default
+import Styles from 'style-loader!css-loader?modules!./styles.css';
+
+// ! to disable all configured normal loaders
+import Styles from '!style-loader!css-loader?modules!./styles.css';
+
+// !! to disable all configured loaders (preLoaders, loaders, postLoaders)
+import Styles from '!!style-loader!css-loader?modules!./styles.css';
+
+// -! to disable all configured preLoaders and loaders but not postLoaders
+import Styles from '-!style-loader!css-loader?modules!./styles.css';
+
+```
+
+### Webpack plugins
+
+
 
 ### Build script
 
@@ -77,7 +110,9 @@ Just like with Gulp or other build processes you can make a build script in your
 
 ## Why use webpack
 
-As I mentioned there are other solutions out there to bundle your code. Well because the development invirement is greatly expanding there are always new langueages and new ways of development in the works. To make it easy why not make use of the different options out there and have them.
+As I mentioned there are other solutions out there to bundle your code. Well because the development environment is greatly expanding there are always new langueages and new ways of development in the works. To make it easy why not make use of the different options out there and have them work together by bundeling them with Webpack. 
+
+Webpack also supports modules. Which on themselves greatly simplify complex code and allow for better scalebility of large applications. So why not use Webpack with modules because is also supports a lot of module formats.
 
 ## Pro's & Con's
 
@@ -87,3 +122,5 @@ As there are new versions of webpack in development it might be difficult to kee
 
 ## Sources:
 https://webpack.js.org/
+
+https://www.youtube.com/watch?v=nfmvexyoHXE

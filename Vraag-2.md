@@ -12,9 +12,3 @@ Het probleem is juist dat ik het zelf niet zie als probleem omdat het dus zo onb
 Het maakt mij eigenlijk niet echt uit in wat voor team ik werk. Zolang iedereen maar vaardig genoeg is om tot een succesvol eindproduct te komen. Wel is het slim om je bewust te zijn van de biases, vooroordelen en stereotypes wanneer je werkt in een team dat het zelfde soort type mens is als jij. Want dan kan je ze over het hoofd zien en dat is niet de bedoeling, je moet proactief zijn en je verplaatsen in anderen. Dus daarom is het veiliger en uiteindelijk beter om een divers en inclusive team te hebben denk ik. Een andere mogelijkheid zou zijn om vaker te testen met meer soorten mensen zodat je een eenzijdig team kunt compenseren met de bevindingen die je daar op doet.
 
 In de recruitment van bedrijven zal ook veel moeten veranderen. Want die bepaald uiteindelijk met wat voor collega's je werkt door mensen wel of niet aan te nemen.
-
-***
-
-# Het artikel
-
-[Link naar artikel](https://github.com/mbergevoet/weekly-nerd-2021/wiki/CSS-Container-Queries)

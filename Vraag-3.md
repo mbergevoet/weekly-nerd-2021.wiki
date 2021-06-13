@@ -25,9 +25,3 @@ Ik heb geleerd hoe verbindingen tussen clients werken met de library socket.io. 
 
 **Human Centered Design** <br>
 Ik ben er achter gekomen hoe veel mensen niet kunnen profiteren van alle mogelijkheden van het web omdat ze een bepaald iets (tijdelijk) niet kunnen. Op dat gebied is nog veel te winnen. Ik heb ook geleerd om de situatie van een beperkt persoon te analyseren en in overleg (met in mijn geval een doof persoon) iets te maken dat het digitale leven voor Darice makkelijker maakt. Ik heb leren testen en communiceren met een beperkt iemand. En ik heb conventies genegeerd om toch te maken wat ik wilde. Door geen WEBVTT te gebruiken maar gewone CSS styling om ondertiteling bij een film fragment te voegen.
-
-***
-
-# Het artikel
-
-[Link naar artikel]()

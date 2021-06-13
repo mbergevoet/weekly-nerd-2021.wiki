@@ -4,7 +4,7 @@ Je hebt geleerd hoe je toegankelijke websites kan maken. Een belangrijk uitgangs
 
 # Antwoord
 
-Ik herken met zelf wel in biases als een standaard profiel avatar voor een man te kiezen zoals in het artikel word beschreven of witte mensen als de standaard te nemen. Dat gaat veel al onbewust omdat het komt door het milieu waar je vandaan komt en waar in je werkt en naar school gaat. Hetzelfde geldt natuurlijk voor mensen met een beperking die ook vergeten worden als (digitale) producten worden ontworpen. 
+Ik herken met zelf wel in biases als een standaard profiel avatar voor een man te kiezen zoals in het artikel word beschreven of witte mensen als de standaard te nemen. Dat gaat veelal onbewust omdat het komt door het milieu waar je bent opgegroeit en waar in je werkt en naar school gaat. Hetzelfde geldt natuurlijk voor mensen met een beperking die ook vergeten worden als (digitale) producten worden ontworpen. 
 
 Als probleem zie ik het niet omdat het dus zo onbewust gaat. Als ontwerper maar ook het bedrijf waar je bij werkt is het belangrijk om je constant af te vragen "Is dit eigenlijk wel de norm waar ik nu van uit ga". Dat zal best lastig zijn in het begin maar het zal wel het beste zijn als het veranderd. Uiteindelijk kan inclusive design zijn vruchten af werpen op het moment dat de producten en ontwerpen die je maakt ook echt representatief zijn voor jou doelgroep. De user experience zal voor meer mensen aangenaam zijn.
 
